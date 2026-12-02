@@ -1,0 +1,1 @@
+{"agent_id":"95972dd2-b732-4451-8023-8bd6382cc1d4","created_at":1796234684,"model":"muse-spark-1.3","note":"subagent session; Muse usage rows to be attached by the parent at bundle time (subagent rows are written only once the run completes)"}
